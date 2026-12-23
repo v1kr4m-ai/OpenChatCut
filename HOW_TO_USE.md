@@ -2,18 +2,18 @@
 
 Local-first AI video editor with a multitrack timeline. An agent (Claude Code, Codex, or the built-in agent) can read and edit real projects through MCP.
 
-Installed at `D:\Claude\Claude_Videos\OpenChatCut` (cloned from github.com/0xsline/OpenChatCut, dependencies installed with `npm install`).
+Installed at `D:\Claude\Cursed_Video_Offline\OpenChatCut` (cloned from github.com/0xsline/OpenChatCut, dependencies installed with `npm install`).
 
 ## 1. Start the editor
 
 ```powershell
-cd D:\Claude\Claude_Videos\OpenChatCut
+cd D:\Claude\Cursed_Video_Offline\OpenChatCut
 npm run dev
 ```
 
 Leave that window running. Open http://localhost:5199 in Chrome or Edge (must be `localhost`, not a LAN IP).
 
-Logs from the last start are in `D:\Claude\Claude_Videos\openchatcut_dev.log`.
+Logs from the last start are in `D:\Claude\Cursed_Video_Offline\openchatcut_dev.log`.
 
 Known issues:
 - `package.json` requires Node 24.22.1 to 24.x. This machine runs Node 25.8.2, so `npm install` printed an engine warning. If anything breaks at runtime, install Node 24 and rerun `npm install`.
